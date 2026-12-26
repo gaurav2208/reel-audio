@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Everything a project builds: voice, timings, captions, mixes, the speech cache
+out/

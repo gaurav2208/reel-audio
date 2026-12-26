@@ -1,0 +1,1613 @@
+{
+ "duration": 98.6667,
+ "fps": 30,
+ "voice": "en-US-AndrewNeural",
+ "shots": [
+  {
+   "id": "hook",
+   "index": 0,
+   "text": "I had a wife, two kids, and ten perfect years. Then I noticed something wrong with a lamp.",
+   "start": 0.0,
+   "end": 6.8667,
+   "voiceStart": 0.55,
+   "voiceEnd": 6.18,
+   "cues": [
+    {
+     "start": 0.55,
+     "end": 1.562,
+     "words": [
+      {
+       "text": "I",
+       "start": 0.55,
+       "end": 0.587
+      },
+      {
+       "text": "had",
+       "start": 0.6,
+       "end": 0.738
+      },
+      {
+       "text": "a",
+       "start": 0.751,
+       "end": 0.806
+      },
+      {
+       "text": "wife,",
+       "start": 0.82,
+       "end": 1.342
+      }
+     ]
+    },
+    {
+     "start": 1.562,
+     "end": 2.441,
+     "words": [
+      {
+       "text": "two",
+       "start": 1.562,
+       "end": 1.74
+      },
+      {
+       "text": "kids,",
+       "start": 1.754,
+       "end": 2.235
+      }
+     ]
+    },
+    {
+     "start": 2.441,
+     "end": 4.053,
+     "words": [
+      {
+       "text": "and",
+       "start": 2.441,
+       "end": 2.551
+      },
+      {
+       "text": "ten",
+       "start": 2.565,
+       "end": 2.812
+      },
+      {
+       "text": "perfect",
+       "start": 2.826,
+       "end": 3.238
+      },
+      {
+       "text": "years.",
+       "start": 3.251,
+       "end": 3.65
+      }
+     ]
+    },
+    {
+     "start": 4.053,
+     "end": 5.385,
+     "words": [
+      {
+       "text": "Then",
+       "start": 4.053,
+       "end": 4.259
+      },
+      {
+       "text": "I",
+       "start": 4.273,
+       "end": 4.314
+      },
+      {
+       "text": "noticed",
+       "start": 4.328,
+       "end": 4.754
+      },
+      {
+       "text": "something",
+       "start": 4.767,
+       "end": 5.111
+      },
+      {
+       "text": "wrong",
+       "start": 5.124,
+       "end": 5.372
+      }
+     ]
+    },
+    {
+     "start": 5.385,
+     "end": 6.53,
+     "words": [
+      {
+       "text": "with",
+       "start": 5.385,
+       "end": 5.495
+      },
+      {
+       "text": "a",
+       "start": 5.509,
+       "end": 5.55
+      },
+      {
+       "text": "lamp.",
+       "start": 5.564,
+       "end": 6.004
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sidewalk",
+   "index": 1,
+   "text": "My last semester of college, a football player nearly three times my size knocked me out cold.",
+   "start": 6.8667,
+   "end": 14.1,
+   "voiceStart": 7.28,
+   "voiceEnd": 12.841,
+   "cues": [
+    {
+     "start": 7.28,
+     "end": 9.006,
+     "words": [
+      {
+       "text": "My",
+       "start": 7.28,
+       "end": 7.358
+      },
+      {
+       "text": "last",
+       "start": 7.372,
+       "end": 7.687
+      },
+      {
+       "text": "semester",
+       "start": 7.701,
+       "end": 8.154
+      },
+      {
+       "text": "of",
+       "start": 8.168,
+       "end": 8.264
+      },
+      {
+       "text": "college,",
+       "start": 8.278,
+       "end": 8.869
+      }
+     ]
+    },
+    {
+     "start": 9.006,
+     "end": 10.503,
+     "words": [
+      {
+       "text": "a",
+       "start": 9.006,
+       "end": 9.02
+      },
+      {
+       "text": "football",
+       "start": 9.034,
+       "end": 9.514
+      },
+      {
+       "text": "player",
+       "start": 9.528,
+       "end": 9.844
+      },
+      {
+       "text": "nearly",
+       "start": 9.858,
+       "end": 10.187
+      },
+      {
+       "text": "three",
+       "start": 10.201,
+       "end": 10.49
+      }
+     ]
+    },
+    {
+     "start": 10.503,
+     "end": 12.069,
+     "words": [
+      {
+       "text": "times",
+       "start": 10.503,
+       "end": 10.915
+      },
+      {
+       "text": "my",
+       "start": 10.929,
+       "end": 11.094
+      },
+      {
+       "text": "size",
+       "start": 11.108,
+       "end": 11.561
+      },
+      {
+       "text": "knocked",
+       "start": 11.575,
+       "end": 11.877
+      },
+      {
+       "text": "me",
+       "start": 11.891,
+       "end": 12.056
+      }
+     ]
+    },
+    {
+     "start": 12.069,
+     "end": 13.191,
+     "words": [
+      {
+       "text": "out",
+       "start": 12.069,
+       "end": 12.248
+      },
+      {
+       "text": "cold.",
+       "start": 12.262,
+       "end": 12.674
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "her",
+   "index": 2,
+   "text": "But I didn't know that. Because the next thing I remember... is meeting her.",
+   "start": 14.1,
+   "end": 20.0,
+   "voiceStart": 14.991,
+   "voiceEnd": 19.252,
+   "cues": [
+    {
+     "start": 14.991,
+     "end": 16.325,
+     "words": [
+      {
+       "text": "But",
+       "start": 14.991,
+       "end": 15.056
+      },
+      {
+       "text": "I",
+       "start": 15.07,
+       "end": 15.111
+      },
+      {
+       "text": "didn't",
+       "start": 15.125,
+       "end": 15.399
+      },
+      {
+       "text": "know",
+       "start": 15.413,
+       "end": 15.578
+      },
+      {
+       "text": "that.",
+       "start": 15.592,
+       "end": 15.921
+      }
+     ]
+    },
+    {
+     "start": 16.325,
+     "end": 17.41,
+     "words": [
+      {
+       "text": "Because",
+       "start": 16.325,
+       "end": 16.709
+      },
+      {
+       "text": "the",
+       "start": 16.723,
+       "end": 16.805
+      },
+      {
+       "text": "next",
+       "start": 16.819,
+       "end": 17.121
+      },
+      {
+       "text": "thing",
+       "start": 17.135,
+       "end": 17.314
+      },
+      {
+       "text": "I",
+       "start": 17.327,
+       "end": 17.396
+      }
+     ]
+    },
+    {
+     "start": 17.41,
+     "end": 19.602,
+     "words": [
+      {
+       "text": "remember…",
+       "start": 17.41,
+       "end": 17.932
+      },
+      {
+       "text": "is",
+       "start": 18.385,
+       "end": 18.481
+      },
+      {
+       "text": "meeting",
+       "start": 18.495,
+       "end": 18.825
+      },
+      {
+       "text": "her.",
+       "start": 18.838,
+       "end": 19.099
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wedding",
+   "index": 3,
+   "text": "It took months to win her over. Two years later, we were married.",
+   "start": 20.0,
+   "end": 25.2333,
+   "voiceStart": 20.452,
+   "voiceEnd": 24.523,
+   "cues": [
+    {
+     "start": 20.452,
+     "end": 21.421,
+     "words": [
+      {
+       "text": "It",
+       "start": 20.452,
+       "end": 20.5
+      },
+      {
+       "text": "took",
+       "start": 20.514,
+       "end": 20.748
+      },
+      {
+       "text": "months",
+       "start": 20.761,
+       "end": 21.063
+      },
+      {
+       "text": "to",
+       "start": 21.077,
+       "end": 21.187
+      },
+      {
+       "text": "win",
+       "start": 21.201,
+       "end": 21.407
+      }
+     ]
+    },
+    {
+     "start": 21.421,
+     "end": 22.401,
+     "words": [
+      {
+       "text": "her",
+       "start": 21.421,
+       "end": 21.572
+      },
+      {
+       "text": "over.",
+       "start": 21.585,
+       "end": 21.998
+      }
+     ]
+    },
+    {
+     "start": 22.401,
+     "end": 23.61,
+     "words": [
+      {
+       "text": "Two",
+       "start": 22.401,
+       "end": 22.634
+      },
+      {
+       "text": "years",
+       "start": 22.648,
+       "end": 22.923
+      },
+      {
+       "text": "later,",
+       "start": 22.937,
+       "end": 23.307
+      }
+     ]
+    },
+    {
+     "start": 23.61,
+     "end": 24.873,
+     "words": [
+      {
+       "text": "we",
+       "start": 23.61,
+       "end": 23.706
+      },
+      {
+       "text": "were",
+       "start": 23.72,
+       "end": 23.829
+      },
+      {
+       "text": "married.",
+       "start": 23.843,
+       "end": 24.351
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "index": 4,
+   "text": "We had a daughter. Then a son. Every morning before work, I went to their rooms first.",
+   "start": 25.2333,
+   "end": 32.0667,
+   "voiceStart": 25.673,
+   "voiceEnd": 31.282,
+   "cues": [
+    {
+     "start": 25.673,
+     "end": 26.819,
+     "words": [
+      {
+       "text": "We",
+       "start": 25.673,
+       "end": 25.729
+      },
+      {
+       "text": "had",
+       "start": 25.743,
+       "end": 25.866
+      },
+      {
+       "text": "a",
+       "start": 25.88,
+       "end": 25.949
+      },
+      {
+       "text": "daughter.",
+       "start": 25.963,
+       "end": 26.416
+      }
+     ]
+    },
+    {
+     "start": 26.819,
+     "end": 27.904,
+     "words": [
+      {
+       "text": "Then",
+       "start": 26.819,
+       "end": 27.025
+      },
+      {
+       "text": "a",
+       "start": 27.039,
+       "end": 27.094
+      },
+      {
+       "text": "son.",
+       "start": 27.108,
+       "end": 27.506
+      }
+     ]
+    },
+    {
+     "start": 27.904,
+     "end": 29.731,
+     "words": [
+      {
+       "text": "Every",
+       "start": 27.904,
+       "end": 28.234
+      },
+      {
+       "text": "morning",
+       "start": 28.248,
+       "end": 28.591
+      },
+      {
+       "text": "before",
+       "start": 28.605,
+       "end": 29.003
+      },
+      {
+       "text": "work,",
+       "start": 29.017,
+       "end": 29.347
+      }
+     ]
+    },
+    {
+     "start": 29.731,
+     "end": 31.632,
+     "words": [
+      {
+       "text": "I",
+       "start": 29.731,
+       "end": 29.759
+      },
+      {
+       "text": "went",
+       "start": 29.772,
+       "end": 29.965
+      },
+      {
+       "text": "to",
+       "start": 29.979,
+       "end": 30.033
+      },
+      {
+       "text": "their",
+       "start": 30.047,
+       "end": 30.226
+      },
+      {
+       "text": "rooms",
+       "start": 30.239,
+       "end": 30.542
+      },
+      {
+       "text": "first.",
+       "start": 30.555,
+       "end": 31.119
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "index": 5,
+   "text": "Then one evening, sitting on the couch, I noticed the lamp. Its perspective was... wrong. Inverted.",
+   "start": 32.0667,
+   "end": 40.4,
+   "voiceStart": 32.682,
+   "voiceEnd": 39.307,
+   "cues": [
+    {
+     "start": 32.682,
+     "end": 33.546,
+     "words": [
+      {
+       "text": "Then",
+       "start": 32.682,
+       "end": 32.777
+      },
+      {
+       "text": "one",
+       "start": 32.79,
+       "end": 32.928
+      },
+      {
+       "text": "evening,",
+       "start": 32.941,
+       "end": 33.353
+      }
+     ]
+    },
+    {
+     "start": 33.546,
+     "end": 34.755,
+     "words": [
+      {
+       "text": "sitting",
+       "start": 33.546,
+       "end": 33.82
+      },
+      {
+       "text": "on",
+       "start": 33.834,
+       "end": 33.917
+      },
+      {
+       "text": "the",
+       "start": 33.93,
+       "end": 34.013
+      },
+      {
+       "text": "couch,",
+       "start": 34.026,
+       "end": 34.535
+      }
+     ]
+    },
+    {
+     "start": 34.755,
+     "end": 36.119,
+     "words": [
+      {
+       "text": "I",
+       "start": 34.755,
+       "end": 34.782
+      },
+      {
+       "text": "noticed",
+       "start": 34.796,
+       "end": 35.18
+      },
+      {
+       "text": "the",
+       "start": 35.194,
+       "end": 35.276
+      },
+      {
+       "text": "lamp.",
+       "start": 35.29,
+       "end": 35.716
+      }
+     ]
+    },
+    {
+     "start": 36.119,
+     "end": 39.657,
+     "words": [
+      {
+       "text": "Its",
+       "start": 36.119,
+       "end": 36.325
+      },
+      {
+       "text": "perspective",
+       "start": 36.339,
+       "end": 36.957
+      },
+      {
+       "text": "was…",
+       "start": 36.971,
+       "end": 37.314
+      },
+      {
+       "text": "wrong.",
+       "start": 37.699,
+       "end": 38.111
+      },
+      {
+       "text": "Inverted.",
+       "start": 38.509,
+       "end": 39.141
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "index": 6,
+   "text": "I couldn't look away. I stopped working. Stopped eating. I stared at it for three days.",
+   "start": 40.4,
+   "end": 47.3,
+   "voiceStart": 40.857,
+   "voiceEnd": 46.497,
+   "cues": [
+    {
+     "start": 40.857,
+     "end": 42.155,
+     "words": [
+      {
+       "text": "I",
+       "start": 40.857,
+       "end": 40.914
+      },
+      {
+       "text": "couldn't",
+       "start": 40.928,
+       "end": 41.216
+      },
+      {
+       "text": "look",
+       "start": 41.23,
+       "end": 41.367
+      },
+      {
+       "text": "away.",
+       "start": 41.381,
+       "end": 41.752
+      }
+     ]
+    },
+    {
+     "start": 42.155,
+     "end": 43.488,
+     "words": [
+      {
+       "text": "I",
+       "start": 42.155,
+       "end": 42.334
+      },
+      {
+       "text": "stopped",
+       "start": 42.348,
+       "end": 42.677
+      },
+      {
+       "text": "working.",
+       "start": 42.691,
+       "end": 43.089
+      }
+     ]
+    },
+    {
+     "start": 43.488,
+     "end": 44.683,
+     "words": [
+      {
+       "text": "Stopped",
+       "start": 43.488,
+       "end": 43.968
+      },
+      {
+       "text": "eating.",
+       "start": 43.982,
+       "end": 44.284
+      }
+     ]
+    },
+    {
+     "start": 44.683,
+     "end": 45.562,
+     "words": [
+      {
+       "text": "I",
+       "start": 44.683,
+       "end": 44.861
+      },
+      {
+       "text": "stared",
+       "start": 44.875,
+       "end": 45.205
+      },
+      {
+       "text": "at",
+       "start": 45.218,
+       "end": 45.301
+      },
+      {
+       "text": "it",
+       "start": 45.315,
+       "end": 45.397
+      },
+      {
+       "text": "for",
+       "start": 45.411,
+       "end": 45.548
+      }
+     ]
+    },
+    {
+     "start": 45.562,
+     "end": 46.847,
+     "words": [
+      {
+       "text": "three",
+       "start": 45.562,
+       "end": 45.809
+      },
+      {
+       "text": "days.",
+       "start": 45.823,
+       "end": 46.317
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leaves",
+   "index": 7,
+   "text": "My wife was terrified. She took the kids to her mother's. And that's when it hit me.",
+   "start": 47.3,
+   "end": 53.6667,
+   "voiceStart": 47.747,
+   "voiceEnd": 52.656,
+   "cues": [
+    {
+     "start": 47.747,
+     "end": 49.518,
+     "words": [
+      {
+       "text": "My",
+       "start": 47.747,
+       "end": 47.838
+      },
+      {
+       "text": "wife",
+       "start": 47.851,
+       "end": 48.222
+      },
+      {
+       "text": "was",
+       "start": 48.236,
+       "end": 48.373
+      },
+      {
+       "text": "terrified.",
+       "start": 48.387,
+       "end": 49.115
+      }
+     ]
+    },
+    {
+     "start": 49.518,
+     "end": 50.452,
+     "words": [
+      {
+       "text": "She",
+       "start": 49.518,
+       "end": 49.779
+      },
+      {
+       "text": "took",
+       "start": 49.793,
+       "end": 49.944
+      },
+      {
+       "text": "the",
+       "start": 49.958,
+       "end": 50.054
+      },
+      {
+       "text": "kids",
+       "start": 50.068,
+       "end": 50.342
+      },
+      {
+       "text": "to",
+       "start": 50.356,
+       "end": 50.439
+      }
+     ]
+    },
+    {
+     "start": 50.452,
+     "end": 51.483,
+     "words": [
+      {
+       "text": "her",
+       "start": 50.452,
+       "end": 50.562
+      },
+      {
+       "text": "mother's.",
+       "start": 50.576,
+       "end": 51.084
+      }
+     ]
+    },
+    {
+     "start": 51.483,
+     "end": 53.006,
+     "words": [
+      {
+       "text": "And",
+       "start": 51.483,
+       "end": 51.675
+      },
+      {
+       "text": "that's",
+       "start": 51.689,
+       "end": 51.84
+      },
+      {
+       "text": "when",
+       "start": 51.853,
+       "end": 51.963
+      },
+      {
+       "text": "it",
+       "start": 51.977,
+       "end": 52.059
+      },
+      {
+       "text": "hit",
+       "start": 52.073,
+       "end": 52.279
+      },
+      {
+       "text": "me.",
+       "start": 52.293,
+       "end": 52.485
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "epiphany",
+   "index": 8,
+   "text": "The lamp isn't real. The house isn't real. My wife, my kids, the last ten years. None of it is real.",
+   "start": 53.6667,
+   "end": 62.4333,
+   "voiceStart": 54.156,
+   "voiceEnd": 61.643,
+   "cues": [
+    {
+     "start": 54.156,
+     "end": 55.571,
+     "words": [
+      {
+       "text": "The",
+       "start": 54.156,
+       "end": 54.206
+      },
+      {
+       "text": "lamp",
+       "start": 54.22,
+       "end": 54.522
+      },
+      {
+       "text": "isn't",
+       "start": 54.55,
+       "end": 54.797
+      },
+      {
+       "text": "real.",
+       "start": 54.811,
+       "end": 55.168
+      }
+     ]
+    },
+    {
+     "start": 55.571,
+     "end": 57.11,
+     "words": [
+      {
+       "text": "The",
+       "start": 55.571,
+       "end": 55.75
+      },
+      {
+       "text": "house",
+       "start": 55.763,
+       "end": 56.066
+      },
+      {
+       "text": "isn't",
+       "start": 56.093,
+       "end": 56.34
+      },
+      {
+       "text": "real.",
+       "start": 56.354,
+       "end": 56.711
+      }
+     ]
+    },
+    {
+     "start": 57.11,
+     "end": 58.03,
+     "words": [
+      {
+       "text": "My",
+       "start": 57.11,
+       "end": 57.343
+      },
+      {
+       "text": "wife,",
+       "start": 57.357,
+       "end": 57.906
+      }
+     ]
+    },
+    {
+     "start": 58.03,
+     "end": 58.895,
+     "words": [
+      {
+       "text": "my",
+       "start": 58.03,
+       "end": 58.181
+      },
+      {
+       "text": "kids,",
+       "start": 58.195,
+       "end": 58.675
+      }
+     ]
+    },
+    {
+     "start": 58.895,
+     "end": 60.461,
+     "words": [
+      {
+       "text": "the",
+       "start": 58.895,
+       "end": 58.991
+      },
+      {
+       "text": "last",
+       "start": 59.005,
+       "end": 59.362
+      },
+      {
+       "text": "ten",
+       "start": 59.376,
+       "end": 59.61
+      },
+      {
+       "text": "years.",
+       "start": 59.623,
+       "end": 60.063
+      }
+     ]
+    },
+    {
+     "start": 60.461,
+     "end": 61.993,
+     "words": [
+      {
+       "text": "None",
+       "start": 60.461,
+       "end": 60.736
+      },
+      {
+       "text": "of",
+       "start": 60.75,
+       "end": 60.832
+      },
+      {
+       "text": "it",
+       "start": 60.846,
+       "end": 60.942
+      },
+      {
+       "text": "is",
+       "start": 60.956,
+       "end": 61.093
+      },
+      {
+       "text": "real.",
+       "start": 61.107,
+       "end": 61.464
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "index": 9,
+   "text": "The lamp grew until all I could see was red. I heard voices. Screaming. And then... pain.",
+   "start": 62.4333,
+   "end": 70.5333,
+   "voiceStart": 62.843,
+   "voiceEnd": 69.434,
+   "cues": [
+    {
+     "start": 62.843,
+     "end": 64.009,
+     "words": [
+      {
+       "text": "The",
+       "start": 62.843,
+       "end": 62.91
+      },
+      {
+       "text": "lamp",
+       "start": 62.924,
+       "end": 63.198
+      },
+      {
+       "text": "grew",
+       "start": 63.212,
+       "end": 63.377
+      },
+      {
+       "text": "until",
+       "start": 63.391,
+       "end": 63.748
+      },
+      {
+       "text": "all",
+       "start": 63.775,
+       "end": 63.995
+      }
+     ]
+    },
+    {
+     "start": 64.009,
+     "end": 65.484,
+     "words": [
+      {
+       "text": "I",
+       "start": 64.009,
+       "end": 64.091
+      },
+      {
+       "text": "could",
+       "start": 64.105,
+       "end": 64.242
+      },
+      {
+       "text": "see",
+       "start": 64.256,
+       "end": 64.476
+      },
+      {
+       "text": "was",
+       "start": 64.49,
+       "end": 64.682
+      },
+      {
+       "text": "red.",
+       "start": 64.696,
+       "end": 65.08
+      }
+     ]
+    },
+    {
+     "start": 65.484,
+     "end": 66.899,
+     "words": [
+      {
+       "text": "I",
+       "start": 65.484,
+       "end": 65.662
+      },
+      {
+       "text": "heard",
+       "start": 65.676,
+       "end": 65.896
+      },
+      {
+       "text": "voices.",
+       "start": 65.909,
+       "end": 66.5
+      }
+     ]
+    },
+    {
+     "start": 66.899,
+     "end": 69.784,
+     "words": [
+      {
+       "text": "Screaming.",
+       "start": 66.899,
+       "end": 67.503
+      },
+      {
+       "text": "And",
+       "start": 67.901,
+       "end": 68.107
+      },
+      {
+       "text": "then…",
+       "start": 68.121,
+       "end": 68.382
+      },
+      {
+       "text": "pain.",
+       "start": 68.835,
+       "end": 69.247
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "awake",
+   "index": 10,
+   "text": "I opened my eyes on that sidewalk, surrounded by strangers. I'd never left it.",
+   "start": 70.5333,
+   "end": 77.1333,
+   "voiceStart": 71.334,
+   "voiceEnd": 76.326,
+   "cues": [
+    {
+     "start": 71.334,
+     "end": 72.297,
+     "words": [
+      {
+       "text": "I",
+       "start": 71.334,
+       "end": 71.404
+      },
+      {
+       "text": "opened",
+       "start": 71.418,
+       "end": 71.679
+      },
+      {
+       "text": "my",
+       "start": 71.692,
+       "end": 71.857
+      },
+      {
+       "text": "eyes",
+       "start": 71.871,
+       "end": 72.187
+      },
+      {
+       "text": "on",
+       "start": 72.201,
+       "end": 72.283
+      }
+     ]
+    },
+    {
+     "start": 72.297,
+     "end": 73.423,
+     "words": [
+      {
+       "text": "that",
+       "start": 72.297,
+       "end": 72.448
+      },
+      {
+       "text": "sidewalk,",
+       "start": 72.461,
+       "end": 73.176
+      }
+     ]
+    },
+    {
+     "start": 73.423,
+     "end": 75.214,
+     "words": [
+      {
+       "text": "surrounded",
+       "start": 73.423,
+       "end": 73.876
+      },
+      {
+       "text": "by",
+       "start": 73.89,
+       "end": 74.055
+      },
+      {
+       "text": "strangers.",
+       "start": 74.069,
+       "end": 74.81
+      }
+     ]
+    },
+    {
+     "start": 75.214,
+     "end": 76.676,
+     "words": [
+      {
+       "text": "I'd",
+       "start": 75.214,
+       "end": 75.475
+      },
+      {
+       "text": "never",
+       "start": 75.488,
+       "end": 75.722
+      },
+      {
+       "text": "left",
+       "start": 75.736,
+       "end": 76.01
+      },
+      {
+       "text": "it.",
+       "start": 76.024,
+       "end": 76.175
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grief",
+   "index": 11,
+   "text": "For three years, I grieved a wife and children who never existed.",
+   "start": 77.1333,
+   "end": 82.6333,
+   "voiceStart": 77.726,
+   "voiceEnd": 81.722,
+   "cues": [
+    {
+     "start": 77.726,
+     "end": 78.95,
+     "words": [
+      {
+       "text": "For",
+       "start": 77.726,
+       "end": 77.837
+      },
+      {
+       "text": "three",
+       "start": 77.851,
+       "end": 78.153
+      },
+      {
+       "text": "years,",
+       "start": 78.167,
+       "end": 78.647
+      }
+     ]
+    },
+    {
+     "start": 78.95,
+     "end": 80.076,
+     "words": [
+      {
+       "text": "I",
+       "start": 78.95,
+       "end": 79.032
+      },
+      {
+       "text": "grieved",
+       "start": 79.059,
+       "end": 79.417
+      },
+      {
+       "text": "a",
+       "start": 79.43,
+       "end": 79.485
+      },
+      {
+       "text": "wife",
+       "start": 79.499,
+       "end": 79.966
+      },
+      {
+       "text": "and",
+       "start": 79.98,
+       "end": 80.062
+      }
+     ]
+    },
+    {
+     "start": 80.076,
+     "end": 82.072,
+     "words": [
+      {
+       "text": "children",
+       "start": 80.076,
+       "end": 80.516
+      },
+      {
+       "text": "who",
+       "start": 80.529,
+       "end": 80.625
+      },
+      {
+       "text": "never",
+       "start": 80.639,
+       "end": 80.969
+      },
+      {
+       "text": "existed.",
+       "start": 80.983,
+       "end": 81.559
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "edge",
+   "index": 12,
+   "text": "I've never seen her again. But sometimes, at the edge of my vision, I see my son.",
+   "start": 82.6333,
+   "end": 89.2,
+   "voiceStart": 83.172,
+   "voiceEnd": 88.391,
+   "cues": [
+    {
+     "start": 83.172,
+     "end": 84.704,
+     "words": [
+      {
+       "text": "I've",
+       "start": 83.172,
+       "end": 83.257
+      },
+      {
+       "text": "never",
+       "start": 83.27,
+       "end": 83.518
+      },
+      {
+       "text": "seen",
+       "start": 83.531,
+       "end": 83.778
+      },
+      {
+       "text": "her",
+       "start": 83.792,
+       "end": 83.902
+      },
+      {
+       "text": "again.",
+       "start": 83.916,
+       "end": 84.3
+      }
+     ]
+    },
+    {
+     "start": 84.704,
+     "end": 85.926,
+     "words": [
+      {
+       "text": "But",
+       "start": 84.704,
+       "end": 84.91
+      },
+      {
+       "text": "sometimes,",
+       "start": 84.924,
+       "end": 85.706
+      }
+     ]
+    },
+    {
+     "start": 85.926,
+     "end": 86.599,
+     "words": [
+      {
+       "text": "at",
+       "start": 85.926,
+       "end": 86.009
+      },
+      {
+       "text": "the",
+       "start": 86.022,
+       "end": 86.105
+      },
+      {
+       "text": "edge",
+       "start": 86.119,
+       "end": 86.352
+      },
+      {
+       "text": "of",
+       "start": 86.366,
+       "end": 86.435
+      },
+      {
+       "text": "my",
+       "start": 86.448,
+       "end": 86.586
+      }
+     ]
+    },
+    {
+     "start": 86.599,
+     "end": 88.741,
+     "words": [
+      {
+       "text": "vision,",
+       "start": 86.599,
+       "end": 86.998
+      },
+      {
+       "text": "I",
+       "start": 87.314,
+       "end": 87.355
+      },
+      {
+       "text": "see",
+       "start": 87.369,
+       "end": 87.602
+      },
+      {
+       "text": "my",
+       "start": 87.616,
+       "end": 87.767
+      },
+      {
+       "text": "son.",
+       "start": 87.781,
+       "end": 88.207
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "five",
+   "index": 13,
+   "text": "He's always five years old. And I can never hear what he says.",
+   "start": 89.2,
+   "end": 98.6667,
+   "voiceStart": 89.791,
+   "voiceEnd": 93.46,
+   "cues": [
+    {
+     "start": 89.791,
+     "end": 91.558,
+     "words": [
+      {
+       "text": "He's",
+       "start": 89.791,
+       "end": 89.919
+      },
+      {
+       "text": "always",
+       "start": 89.932,
+       "end": 90.303
+      },
+      {
+       "text": "five",
+       "start": 90.317,
+       "end": 90.592
+      },
+      {
+       "text": "years",
+       "start": 90.606,
+       "end": 90.853
+      },
+      {
+       "text": "old.",
+       "start": 90.867,
+       "end": 91.155
+      }
+     ]
+    },
+    {
+     "start": 91.558,
+     "end": 92.534,
+     "words": [
+      {
+       "text": "And",
+       "start": 91.558,
+       "end": 91.778
+      },
+      {
+       "text": "I",
+       "start": 91.792,
+       "end": 91.888
+      },
+      {
+       "text": "can",
+       "start": 91.902,
+       "end": 92.053
+      },
+      {
+       "text": "never",
+       "start": 92.067,
+       "end": 92.3
+      },
+      {
+       "text": "hear",
+       "start": 92.314,
+       "end": 92.52
+      }
+     ]
+    },
+    {
+     "start": 92.534,
+     "end": 93.81,
+     "words": [
+      {
+       "text": "what",
+       "start": 92.534,
+       "end": 92.643
+      },
+      {
+       "text": "he",
+       "start": 92.657,
+       "end": 92.726
+      },
+      {
+       "text": "says.",
+       "start": 92.74,
+       "end": 93.289
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

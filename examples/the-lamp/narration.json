@@ -1,0 +1,21 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "-9%",
+  "pitch": "-3Hz",
+  "shots": [
+    { "id": "hook",     "lead": 0.55, "tail": 0.70, "text": "I had a wife, two kids, and ten perfect years. Then I noticed something wrong with a lamp." },
+    { "id": "sidewalk", "lead": 0.40, "tail": 1.25, "text": "My last semester of college, a football player nearly three times my size knocked me out cold." },
+    { "id": "her",      "lead": 0.90, "tail": 0.75, "text": "But I didn't know that. Because the next thing I remember... is meeting her." },
+    { "id": "wedding",  "lead": 0.45, "tail": 0.70, "text": "It took months to win her over. Two years later, we were married." },
+    { "id": "family",   "lead": 0.45, "tail": 0.80, "text": "We had a daughter. Then a son. Every morning before work, I went to their rooms first." },
+    { "id": "wrong",    "lead": 0.60, "tail": 1.10, "text": "Then one evening, sitting on the couch, I noticed the lamp. Its perspective was... wrong. Inverted." },
+    { "id": "days",     "lead": 0.45, "tail": 0.80, "text": "I couldn't look away. I stopped working. Stopped eating. I stared at it for three days." },
+    { "id": "leaves",   "lead": 0.45, "tail": 1.00, "text": "My wife was terrified. She took the kids to her mother's. And that's when it hit me." },
+    { "id": "epiphany", "lead": 0.50, "tail": 0.80, "text": "The lamp isn't real. The house isn't real. My wife, my kids, the last ten years. None of it is real." },
+    { "id": "red",      "lead": 0.40, "tail": 1.10, "text": "The lamp grew until all I could see was red. I heard voices. Screaming. And then... pain." },
+    { "id": "awake",    "lead": 0.80, "tail": 0.80, "text": "I opened my eyes on that sidewalk, surrounded by strangers. I'd never left it." },
+    { "id": "grief",    "lead": 0.60, "tail": 0.90, "text": "For three years, I grieved a wife and children who never existed." },
+    { "id": "edge",     "lead": 0.55, "tail": 0.80, "text": "I've never seen her again. But sometimes, at the edge of my vision, I see my son." },
+    { "id": "five",     "lead": 0.60, "tail": 5.20, "text": "He's always five years old. And I can never hear what he says." }
+  ]
+}

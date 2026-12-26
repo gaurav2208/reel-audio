@@ -1,0 +1,18 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "-9%",
+  "pitch": "-3Hz",
+  "fps": 30,
+  "shots": [
+    { "id": "call", "lead": 0.5, "tail": 0.6,
+      "text": "The phone rang at three in the morning. Nobody was on the line." },
+    { "id": "whisper", "lead": 0.4, "tail": 0.4,
+      "lines": [
+        { "text": "Then I heard breathing. And a whisper." },
+        { "text": "Don't open the door.", "voice": "en-US-AvaNeural", "rate": "-18%", "pitch": "-8Hz", "gap": 0.6 }
+      ] },
+    { "id": "beat", "duration": 1.6 },
+    { "id": "door", "lead": 0.3, "tail": 2.6,
+      "text": "I looked at the door. It was already open." }
+  ]
+}
