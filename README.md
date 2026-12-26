@@ -23,10 +23,10 @@ It grew out of one 99-second story reel. That reel's script, score and original 
 
 ## Install as a Claude Code skill
 
-Clone this repository into your skills folder (use this repository's own address):
+Clone this repository into your skills folder:
 
 ```powershell
-git clone <this-repository-url> "$HOME\.claude\skills\reel-audio"
+git clone https://github.com/gaurav2208/reel-audio "$HOME\.claude\skills\reel-audio"
 ```
 
 Start a new Claude Code session and it is available everywhere. To update it later, run `git pull`
